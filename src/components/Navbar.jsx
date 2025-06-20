@@ -16,7 +16,6 @@ const Navbar = () => {
     >
       {/* Logo */}
       <Logo />
-
       {/* Desktop Nav */}
       <ul className="hidden md:flex gap-10 text-[20px] font-[400]">
         {navItems.map((item) => (
@@ -44,7 +43,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="absolute top-[70px] right-0 w-1/2 my-5 backdrop-blur-md bg-white/80 text-black rounded-xl shadow-lg px-6 py-4 flex flex-col text-center items-center gap-4 text-[18px] font-medium md:hidden z-50">
+        <div className="absolute top-[70px] right-0 w-full my-5 backdrop-blur-md bg-white/90 text-black rounded-xl shadow-lg px-6 py-4 flex flex-col text-center items-center gap-4 text-[18px] font-medium md:hidden z-50 transform transition-all duration-300 ease-in-out scale-100 opacity-100">
           {navItems.map((item) => (
             <a
               key={item}
@@ -55,10 +54,10 @@ const Navbar = () => {
               {item}
             </a>
           ))}
-          <button className="bg-[#23D9E9] hover:bg-cyan-400 text-black w-3/4 text-[20px] font-600 px-4 py-2 rounded-full shadow">
+          <div className=" text-black text-[20px] font-600 px-4 py-2 w-full">
             Career
-          </button>
-          <button className="bg-black/10 hover:bg-black/20 w-3/4 text-black text-[20px] font-600 px-4 py-2 rounded-full shadow">
+          </div>
+          <button className=" w-full text-black text-[20px] font-600 px-4 py-2">
             App
           </button>
         </div>
