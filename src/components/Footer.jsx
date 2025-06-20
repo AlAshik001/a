@@ -6,90 +6,99 @@ import xLogo from "../assets/xLogo.png";
 
 const Footer = () => {
   return (
-    <div className="bg-white py-16 px-8">
-      <div className="mx-10">
-        <h1 className="text-[80px] font-500 mb-16">Contact us</h1>
-        <div className="flex flex-col lg:flex-row gap-12 items-start">
+    <div className="bg-white py-10 px-4 md:px-8">
+      <div className="mx-4 md:mx-10">
+        <h1 className="text-[40px] md:text-[80px] font-500 mb-8 md:mb-16 text-center md:text-left">
+          Contact us
+        </h1>
+
+        <div className="flex flex-col lg:flex-row gap-10 md:gap-12 items-center lg:items-start">
           {/* Image */}
-          <div className="lg:w-1/2">
-            <div className=" rounded-lg overflow-hidden">
+          <div className="w-full lg:w-1/2 flex justify-start">
+            <div className="rounded-lg overflow-hidden">
               <img
                 src={fotImg}
                 alt="Team meeting"
-                className="w-[450px] h-[550px] rounded-2xl object-cover"
+                className="w-[90%] mx-auto md:w-[450px] h-auto md:h-[550px] rounded-2xl object-cover"
               />
             </div>
           </div>
 
           {/* Right side */}
-          <div className="lg:w-1/2">
-            <p className="text-[25px] font-600 text-gray-600 mb-12 py-8 text-center leading-relaxed border-b-1 border-gray-300">
+          <div className="w-full lg:w-1/2">
+            <p className="text-[18px] md:text-[25px] font-600 text-gray-600 mb-8 md:mb-12 py-6 text-center leading-relaxed border-b border-gray-300">
               If you have any questions or any general enquiries
-              <br />
+              <br className="hidden md:block" />
               contact us with these platforms
             </p>
 
-            <div className="flex flex-col md:flex-row gap-20">
-              {/* General Enquiries Section */}
-              <div className="flex-1 pl-4">
-                <h3 className="text-[20px] font-600 text-gray-800 mb-6">
+            <div className="flex flex-col md:flex-row gap-10 md:gap-20">
+              {/* General Enquiries */}
+              <div className="flex-1 px-2 md:pl-4">
+                <h3 className="text-[18px] md:text-[20px] font-600 text-gray-800 mb-4 md:mb-6">
                   General Enquiries
                 </h3>
 
-                <div className="space-y-6">
+                <div className="space-y-4 md:space-y-6">
                   <div>
-                    <h4 className="text-[18px] font-800 text-gray-600">
+                    <h4 className="text-[16px] md:text-[18px] font-800 text-gray-600">
                       Email
                     </h4>
-                    <p className="text-gray-600 font-600">
+                    <p className="text-gray-600 font-600 text-[15px] md:text-[16px]">
                       helpingmbbs@gmail.com
                     </p>
                   </div>
 
                   <div>
-                    <h4 className="text-[18px] font-800 text-gray-600">
+                    <h4 className="text-[16px] md:text-[18px] font-800 text-gray-600">
                       Phone
                     </h4>
-                    <p className="text-gray-600 font-600">+91 8825404647</p>
+                    <p className="text-gray-600 font-600 text-[15px] md:text-[16px]">
+                      +91 8825404647
+                    </p>
                   </div>
                 </div>
               </div>
 
-              {/* Vertical divider */}
+              {/* Divider */}
               <div className="hidden md:block w-px bg-gray-200"></div>
 
               {/* Social Media */}
-              <div className="flex-1">
-                <h3 className="text-[20px] font-600 text-gray-800 mb-6">
+              <div className="flex-1 px-2">
+                <h3 className="text-[18px] md:text-[20px] font-600 text-gray-800 mb-4 md:mb-6">
                   Social Media
                 </h3>
 
-                <div className="space-y-6">
+                <div className="space-y-4 md:space-y-6">
                   <div className="flex items-center gap-3">
                     <img
                       src={instaLogo}
-                      alt="instagram"
+                      alt="Instagram"
                       className="h-[20px] w-[20px] opacity-60"
-                    ></img>
-                    <span className="text-gray-600">Instagram</span>
+                    />
+                    <span className="text-gray-600 text-[15px] md:text-[16px]">
+                      Instagram
+                    </span>
                   </div>
-
                   <div className="flex items-center gap-3">
                     <img
                       src={fbLogo}
-                      alt="facebook"
+                      alt="Facebook"
                       className="h-[20px] w-[20px] opacity-60"
-                    ></img>
-                    <span className="text-gray-600">Facebook</span>
+                    />
+                    <span className="text-gray-600 text-[15px] md:text-[16px]">
+                      Facebook
+                    </span>
                   </div>
-
                   <div className="flex items-center gap-3">
                     <img
                       src={xLogo}
-                      alt="XTwitter"
+                      alt="Twitter"
                       className="h-[20px] w-[20px] opacity-60"
-                    ></img>
-                    <span className="text-gray-600">Twitter</span>
+                    />
+                    <span className="text-gray-600 text-[15px] md:text-[16px]">
+                      Twitter
+                    </span>
                   </div>
                 </div>
               </div>

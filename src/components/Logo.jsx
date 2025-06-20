@@ -3,7 +3,7 @@ import logo from "../assets/logo.png";
 
 const Logo = () => {
   return (
-    <div className="text-[40px] font-[700] flex items-center gap-2">
+    <div className="text-[27px] md:text-[40px] font-[700] flex items-center gap-2">
       <img src={logo} alt="Logo" className="h-[48px] w-[65.82px]" />
       Helping <span className="text-white">MBBS</span>
     </div>
