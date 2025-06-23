@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { FiMenu, FiX } from "react-icons/fi";
 import logo from "../assets/logo.png";
+import { Link } from "react-router-dom";
 
 const Navbar2 = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -23,15 +24,15 @@ const Navbar2 = () => {
 
         {/* Desktop Nav */}
         <div className="hidden md:flex space-x-20 text-sm md:text-[30px] underline underline-offset-4  font-medium">
-          <a href="#home" className="hover:underline">
+          <Link to="/" className="hover:underline">
             Home
-          </a>
-          <a href="#about" className="hover:underline">
+          </Link>
+          <Link to="/about" className="hover:underline">
             About us
-          </a>
-          <a href="#career" className="hover:underline">
+          </Link>
+          <Link to="/join-us" className="hover:underline">
             Career
-          </a>
+          </Link>
         </div>
 
         {/* Mobile Hamburger Icon */}
@@ -47,27 +48,23 @@ const Navbar2 = () => {
       {/* Mobile Menu */}
       {isOpen && (
         <div className="md:hidden text-center w-full bg-gradient-to-b from-[#f5f5f5] to-[#e0e0e0]  rounded-lg py-4 px-6 flex flex-col space-y-4 text-[20px] font-medium text-gray-600 absolute right-0  top-16 z-50 ">
-          <a
-            href="#home"
+          <Link
+            to="/"
             onClick={() => setIsOpen(false)}
             className="hover:underline underline-offset-4"
           >
             Home
-          </a>
-          <a
-            href="#about"
-            onClick={() => setIsOpen(false)}
-            className="hover:underline underline-offset-4"
-          >
+          </Link>
+          <Link to="/about" onClick={() => setIsOpen(false)}>
             About us
-          </a>
-          <a
-            href="#career"
+          </Link>
+          <Link
+            to="/join-us"
             onClick={() => setIsOpen(false)}
             className="hover:underline underline-offset-4"
           >
             Career
-          </a>
+          </Link>
         </div>
       )}
     </nav>
