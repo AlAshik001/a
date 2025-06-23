@@ -1,10 +1,8 @@
 import React from "react";
-import NavItem from "./NavItem";
 import Logo from "./Logo";
 import { useState } from "react";
 import { FiMenu, FiX } from "react-icons/fi";
-
-const navItems = ["About", "Contacts", "FAQs"];
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -18,19 +16,38 @@ const Navbar = () => {
       <Logo />
       {/* Desktop Nav */}
       <ul className="hidden md:flex gap-10 text-[20px] font-[400]">
-        {navItems.map((item) => (
-          <NavItem key={item} label={item} />
-        ))}
+        <Link
+          to="/about"
+          className="cursor-pointer hover:underline hover:text-cyan-300 transition-all duration-150"
+        >
+          About
+        </Link>
+        <Link
+          to="/contact"
+          className="cursor-pointer hover:underline hover:text-cyan-300 transition-all duration-150"
+        >
+          Contacts
+        </Link>
+        <Link
+          to="/contact"
+          className="cursor-pointer hover:underline hover:text-cyan-300 transition-all duration-150"
+        >
+          FAQs
+        </Link>
       </ul>
 
       {/* Desktop Buttons */}
       <div className="hidden md:flex gap-3">
-        <button className="bg-[#23D9E9] hover:bg-cyan-400 text-black text-[25px] font-600 px-4 py-1.5 rounded-full shadow h-[55px] w-[165px]">
-          Career
-        </button>
-        <button className="bg-white/70 text-black text-[25px] font-600 px-4 py-1.5 rounded-full shadow h-[55px] w-[165px]">
-          App
-        </button>
+        <Link to="/join-us">
+          <button className="bg-[#23D9E9] cursor-pointer hover:bg-cyan-400 text-black text-[25px] font-600 px-4 py-1.5 rounded-full shadow h-[55px] w-[165px]">
+            Career
+          </button>
+        </Link>
+        <Link to="/apps">
+          <button className="bg-white/70 cursor-pointer text-black text-[25px] font-600 px-4 py-1.5 rounded-full shadow h-[55px] w-[165px]">
+            App
+          </button>
+        </Link>
       </div>
 
       {/* Mobile Hamburger */}
@@ -43,23 +60,42 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="absolute top-[70px] right-0 w-full my-5 backdrop-blur-md bg-white/90 text-black rounded-xl shadow-lg px-6 py-4 flex flex-col text-center items-center gap-4 text-[18px] font-medium md:hidden z-50 transform transition-all duration-300 ease-in-out scale-100 opacity-100">
-          {navItems.map((item) => (
-            <a
-              key={item}
-              href={`#${item.toLowerCase()}`}
-              onClick={() => setIsOpen(false)}
-              className="w-full hover:underline"
-            >
-              {item}
-            </a>
-          ))}
-          <div className=" text-black text-[20px] font-600 px-4 py-2 w-full">
+        <div className="absolute top-[70px] right-0 w-full my-5 bg-gradient-to-t from-[#88EDF6] to-[#EDEDED] text-black rounded-xl shadow-lg px-6 py-4 flex flex-col text-center items-center gap-4 text-[18px] font-medium md:hidden z-50 transform transition-all duration-300 ease-in-out scale-100 opacity-100">
+          <Link
+            to="/about"
+            onClick={() => setIsOpen(false)}
+            className=" hover:underline w-full"
+          >
+            About
+          </Link>
+          <Link
+            to="/contact"
+            onClick={() => setIsOpen(false)}
+            className=" hover:underline w-full"
+          >
+            Contact
+          </Link>
+          <Link
+            to="/contact"
+            onClick={() => setIsOpen(false)}
+            className=" hover:underline w-full"
+          >
+            FAQs
+          </Link>
+          <Link
+            to="/join-us"
+            onClick={() => setIsOpen(false)}
+            className=" hover:underline w-full"
+          >
             Career
-          </div>
-          <button className=" w-full text-black text-[20px] font-600 px-4 py-2">
-            App
-          </button>
+          </Link>
+          <Link
+            to="/apps"
+            onClick={() => setIsOpen(false)}
+            className=" hover:underline w-full"
+          >
+            Apps
+          </Link>
         </div>
       )}
     </nav>

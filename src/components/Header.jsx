@@ -5,7 +5,7 @@ import Navbar from "./Navbar";
 const Header = () => {
   return (
     <>
-      <header className="relative text-white h-auto mb-15 md:h-[700px] overflow-hidden">
+      <header className="relative  text-white h-auto mb-15 md:h-[700px] overflow-hidden">
         {/* Navbar*/}
         <div className="absolute top-0 left-0 w-full z-30">
           <Navbar />
