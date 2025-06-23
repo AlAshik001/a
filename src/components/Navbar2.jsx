@@ -46,7 +46,7 @@ const Navbar2 = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden mt-4 bg-white shadow-md rounded-lg py-4 px-6 flex flex-col space-y-4 text-[20px] font-medium text-gray-600 absolute right-4 top-20 z-50">
+        <div className="md:hidden text-center w-full bg-gradient-to-b from-[#f5f5f5] to-[#e0e0e0]  rounded-lg py-4 px-6 flex flex-col space-y-4 text-[20px] font-medium text-gray-600 absolute right-0  top-16 z-50 ">
           <a
             href="#home"
             onClick={() => setIsOpen(false)}
